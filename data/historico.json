@@ -1,8 +1,19 @@
 {
-  "gerado_em": "2026-11-16T01:31:15",
+  "gerado_em": "2026-11-23T02:05:46",
   "alteracoes_preco": [],
   "edicoes_manuais": [],
   "execucoes": [
+    {
+      "data_inicio": "2026-11-23 02:02:16",
+      "data_fim": null,
+      "modo": "completo",
+      "modelos_novos": 0,
+      "precos_novos": 0,
+      "precos_alterados": 0,
+      "precos_iguais": 0,
+      "inativados": 0,
+      "estado": "em_curso"
+    },
     {
       "data_inicio": "2026-11-16 01:27:23",
       "data_fim": null,
